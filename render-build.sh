@@ -105,6 +105,10 @@ cp "achadinhos-v457/share-optin-v500.css" "$OUT/achadinhos-v457/"
 cp "achadinhos-v457/v539-sales.css" "$OUT/achadinhos-v457/"
 mkdir -p "$OUT/achadinhos-v457/assets/v539"
 cp achadinhos-v457/assets/v539/*.webp "$OUT/achadinhos-v457/assets/v539/"
+# V5.46: rights-owned programmatic illustrations; no seller media embedded.
+mkdir -p "$OUT/achadinhos-v457/assets/v546/web" "$OUT/achadinhos-v457/assets/v546/pinterest"
+cp achadinhos-v457/assets/v546/web/*.png "$OUT/achadinhos-v457/assets/v546/web/"
+cp achadinhos-v457/assets/v546/pinterest/*.png "$OUT/achadinhos-v457/assets/v546/pinterest/"
 # V4.99: specific editorial share URLs with SKU metadata. No prices or fake product photos.
 for f in share-v499/*.html; do cp "$f" "$OUT/$(basename "$f")"; done
 # Rewrite canonical, OpenGraph, sitemap and robots absolute URL to this site's real Render hostname.
