@@ -112,6 +112,9 @@ cp achadinhos-v457/assets/v546/pinterest/*.png "$OUT/achadinhos-v457/assets/v546
 # V5.47: 2:3 Pinterest growth-sprint creatives; owned programmatic artwork.
 mkdir -p "$OUT/achadinhos-v457/assets/v547/pinterest"
 cp achadinhos-v457/assets/v547/pinterest/*.png "$OUT/achadinhos-v457/assets/v547/pinterest/"
+# V5.48: seasonal summer/travel Pinterest cohort; owned programmatic artwork.
+mkdir -p "$OUT/achadinhos-v457/assets/v548/pinterest"
+cp achadinhos-v457/assets/v548/pinterest/*.png "$OUT/achadinhos-v457/assets/v548/pinterest/"
 # V4.99: specific editorial share URLs with SKU metadata. No prices or fake product photos.
 for f in share-v499/*.html; do cp "$f" "$OUT/$(basename "$f")"; done
 # Rewrite canonical, OpenGraph, sitemap and robots absolute URL to this site's real Render hostname.
